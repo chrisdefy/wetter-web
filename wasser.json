@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-19",
+  "stand": "2026-12-20",
   "seen": [
     {
       "ort": "Schlachtensee",
@@ -7,12 +7,12 @@
     },
     {
       "ort": "Schweriner See",
-      "temperatur": 4.7
+      "temperatur": 4.8
     },
     {
       "ort": "Save Belgrad",
-      "temperatur": 5.4,
-      "datum": "2026-12-19"
+      "temperatur": 5.5,
+      "datum": "2026-12-20"
     }
   ]
 }
